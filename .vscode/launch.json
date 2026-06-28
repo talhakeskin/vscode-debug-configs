@@ -1,23 +1,41 @@
 {
-    "folders": [
-        { "path": "ApiX" },
-        { "path": "ApiY" }
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ApiX Debug",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/ApiX/ApiX.csproj"
+        },
+        {
+            "name": "ApiY Debug",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/ApiY/ApiY.csproj"
+        },
+        {
+            "name": "ApiZ Debug",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/ApiZ/ApiZ.csproj"
+        }
     ],
-    "settings": {},
-    "launch": {
-        "configurations": [
-            {
-                "name": "ApiX Debug",
-                "type": "dotnet",
-                "request": "launch",
-                "projectPath": "${workspaceFolder:ApiX}/ApiX.csproj"
-            },
-            {
-                "name": "ApiY Debug",
-                "type": "dotnet",
-                "request": "launch",
-                "projectPath": "${workspaceFolder:ApiY}/ApiY.csproj"
-            }
-        ]
-    }
+    "compounds": [
+        {
+            "name": "Debug All APIs",
+            "configurations": ["ApiX Debug", "ApiY Debug", "ApiZ Debug"]
+        },
+        {
+            "name": "Debug ApiX + ApiY",
+            "configurations": ["ApiX Debug", "ApiY Debug"]
+        },
+        {
+            "name": "Debug ApiX + ApiZ",
+            "configurations": ["ApiX Debug", "ApiZ Debug"]
+        },
+        {
+            "name": "Debug ApiY + ApiZ",
+            "configurations": ["ApiY Debug", "ApiZ Debug"]
+        }
+    ]
 }
