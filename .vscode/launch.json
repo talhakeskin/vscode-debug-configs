@@ -10,13 +10,13 @@
                 "name": "ApiX Debug",
                 "type": "dotnet",
                 "request": "launch",
-                "projectPath": "${workspaceFolder}/ApiX/ApiX.csproj"
+                "projectPath": "${workspaceFolder:ApiX}/ApiX.csproj"
             },
             {
                 "name": "ApiY Debug",
                 "type": "dotnet",
                 "request": "launch",
-                "projectPath": "${workspaceFolder}/ApiY/ApiY.csproj"
+                "projectPath": "${workspaceFolder:ApiY}/ApiY.csproj"
             }
         ]
     }
